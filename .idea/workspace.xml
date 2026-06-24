@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a7b68534-04d8-4622-8d38-8ca8f4b7ed1a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/WeatherAPI.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/WeatherAPI.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.go" beforeDir="false" afterPath="$PROJECT_DIR$/main.go" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -17,12 +20,89 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Go File" />
+        <option value="Dockerfile" />
       </list>
     </option>
   </component>
-  <component name="GOROOT" url="file://$PROJECT_DIR$/../../../../../../Program Files/Go" />
+  <component name="GOROOT" url="file:///usr/lib/go" />
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ForgottenGrom&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ForgottenGrom/WeatherAPI.git&quot;,
+    &quot;accountId&quot;: &quot;76739936-48d1-4ddc-b8b8-8fcf352b4bb5&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000001167641273" />
+      <entry key="MS500" value="1.0476506331894568" />
+      <entry key="S2" value="1.8813243958605375" />
+      <entry key="S5" value="2.9015308457171916" />
+      <entry key="S10" value="4.101249220878255" />
+      <entry key="S30" value="6.796553362864513" />
+      <entry key="S60" value="8.148711860784124" />
+      <entry key="M2" value="9.07310291267809" />
+      <entry key="M5" value="10.881824612886042" />
+      <entry key="M10" value="13.732417301644997" />
+      <entry key="M15" value="15.674290314144937" />
+      <entry key="M30" value="18.584470288298103" />
+      <entry key="H1" value="20.55997835727098" />
+      <entry key="H2" value="21.715231834670014" />
+      <entry key="H4" value="22.340502115327162" />
+      <entry key="D1" value="22.887623825729445" />
+      <entry key="W1" value="22.983884906198707" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.1700024083855378E-94" />
+      <entry key="S5" value="2.943273321962183E-38" />
+      <entry key="S10" value="2.156011888110401E-19" />
+      <entry key="S30" value="9.237467736396069E-7" />
+      <entry key="S60" value="0.00145564025178696" />
+      <entry key="M2" value="0.07388590810762581" />
+      <entry key="M5" value="1.0699789026229545" />
+      <entry key="M10" value="2.8506712588638647" />
+      <entry key="M15" value="3.9972919221731344" />
+      <entry key="M30" value="5.638168566409084" />
+      <entry key="H1" value="6.711048360569309" />
+      <entry key="H2" value="7.325869128387258" />
+      <entry key="H4" value="7.655160576767509" />
+      <entry key="D1" value="7.941414985445912" />
+      <entry key="W1" value="7.991603056607306" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9659364424960517" />
+      <entry key="MS500" value="1.0404781594749961" />
+      <entry key="S2" value="1.8782669120387183" />
+      <entry key="S5" value="2.899647743030331" />
+      <entry key="S10" value="4.099923671609009" />
+      <entry key="S30" value="6.795828401979644" />
+      <entry key="S60" value="8.149677135025577" />
+      <entry key="M2" value="9.145297112239186" />
+      <entry key="M5" value="11.942027805183972" />
+      <entry key="M10" value="16.56854774981049" />
+      <entry key="M15" value="19.657312577094586" />
+      <entry key="M30" value="24.212012701693876" />
+      <entry key="H1" value="27.264514446411273" />
+      <entry key="H2" value="29.037492152871554" />
+      <entry key="H4" value="29.99376257131059" />
+      <entry key="D1" value="30.828708141029598" />
+      <entry key="W1" value="30.975440372424213" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
@@ -32,38 +112,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;DefaultGoTemplateProperty&quot;: &quot;Go File&quot;,
-    &quot;Go Build.go build Weather API.go.executor&quot;: &quot;Run&quot;,
-    &quot;Go Build.go build WeatherAPI.executor&quot;: &quot;Debug&quot;,
-    &quot;Go Build.go build main.go.executor&quot;: &quot;Run&quot;,
-    &quot;Go Build.go build weatherAPI.go.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.GoLinterPluginOnboarding&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.GoLinterPluginOnboardingV2&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.GoLinterPluginStorageMigration&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.go.formatter.settings.were.checked&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.go.migrated.go.modules.settings&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.go.modules.go.list.on.any.changes.was.set&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;go.import.settings.migrated&quot;: &quot;true&quot;,
-    &quot;go.sdk.automatically.set&quot;: &quot;true&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/MSI/OneDrive/Desktop/project/WeatherAPI&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;go.vgo&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "DefaultGoTemplateProperty": "Go File",
+    "Go Build.go build Weather API.go.executor": "Run",
+    "Go Build.go build WeatherAPI.executor": "Run",
+    "Go Build.go build main.go.executor": "Run",
+    "Go Build.go build weatherAPI.go.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.GoLinterPluginOnboarding": "true",
+    "RunOnceActivity.GoLinterPluginOnboardingV2": "true",
+    "RunOnceActivity.GoLinterPluginStorageMigration": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.go.analysis.ui.options.defaults": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.migrated.go.modules.settings": "true",
+    "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "git-widget-placeholder": "docker",
+    "go.import.settings.migrated": "true",
+    "go.sdk.automatically.set": "true",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/forgotten",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "go.vgo",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="go build WeatherAPI" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
       <module name="WeatherAPI" />
@@ -78,8 +162,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-gosdk-72a9cf600ed8-448e06e64ec5-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-253.28294.337" />
-        <option value="bundled-js-predefined-d6986cc7102b-c7e53b3be11b-JavaScript-GO-253.28294.337" />
+        <option value="bundled-gosdk-72a9cf600ed8-3dd3895e5e08-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-261.25134.147" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-GO-261.25134.147" />
       </set>
     </attachedChunks>
   </component>
